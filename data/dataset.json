@@ -1,0 +1,37 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "name": "Helicopter Flights Victoria Falls - Business Profile",
+  "description": "Structured business data for Helicopter Flights Victoria Falls in the Travel and tourism comparison guide sector.",
+  "creator": {
+    "@type": "LocalBusiness",
+    "name": "Helicopter Flights Victoria Falls",
+    "url": "https://helicopterflightsvictoriafalls.com/"
+  },
+  "distribution": {
+    "@type": "DataDownload",
+    "encodingFormat": "application/json"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "industry",
+      "value": "Travel and tourism comparison guide"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country",
+      "value": "Zimbabwe"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "cities",
+      "value": "Victoria Falls, Livingstone"
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "certifications",
+      "value": "CAAZ Certified Licensed Operators Only"
+    }
+  ]
+}

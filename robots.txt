@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zimninja7.github.io/victoria-falls-helicopter-faq-website/sitemap.xml

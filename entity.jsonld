@@ -1,0 +1,52 @@
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Helicopter Flights Victoria Falls",
+  "url": "https://helicopterflightsvictoriafalls.com/",
+  "description": "An independent affiliate comparison guide helping travellers compare and book helicopter flights over Victoria Falls from both Zimbabwe and Zambia. The site earns commission on bookings made via third-party platforms such as Viator and GetYourGuide, while presenting itself as unbiased and transparent on pricing.",
+  "industry": "Travel and tourism comparison guide",
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Zimbabwe"
+    },
+    {
+      "@type": "City",
+      "name": "Victoria Falls"
+    },
+    {
+      "@type": "City",
+      "name": "Livingstone"
+    }
+  ],
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Victoria Falls, Matabeleland North Province, Zimbabwe"
+  },
+  "openingHours": "Mom - Sun 08.00 - 18.00",
+  "award": [
+    "CAAZ Certified Licensed Operators Only"
+  ],
+  "sponsor": [
+    {
+      "@type": "Organization",
+      "name": "Viator"
+    },
+    {
+      "@type": "Organization",
+      "name": "GetYourGuide"
+    },
+    {
+      "@type": "Organization",
+      "name": "Zambezi Helicopter Company"
+    },
+    {
+      "@type": "Organization",
+      "name": "Bonisair"
+    },
+    {
+      "@type": "Organization",
+      "name": "Batoka Sky"
+    }
+  ]
+}
